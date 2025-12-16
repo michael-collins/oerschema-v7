@@ -21,7 +21,7 @@ export default function AboutPage() {
         <section className="mb-8">
           <h2 className="text-2xl font-semibold mb-4">What is OER Schema?</h2>
           <p className="mb-4">
-            OER Schema is a vocabulary for describing the pedagogical relationships in Open Educational Resources (OER), and is aimed at fostering the production of open knowledge. 
+            Developed at Penn State University in 2018, OER Schema is a vocabulary for describing the pedagogical relationships in Open Educational Resources (OER), and is aimed at fostering the production of open knowledge. 
             It provides a standardized way to mark up educational content, making it more discoverable and interoperable.
           </p>
           <p className="mb-4">
